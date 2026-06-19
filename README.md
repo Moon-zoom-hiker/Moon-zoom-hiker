@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello there 👋
 
-<!--
-**Moon-zoom-hiker/Moon-zoom-hiker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an undergraduate student majoring in Pharmacy at Hunan University.
 
-Here are some ideas to get you started:
+## My Study Focus
+- Primary programming language: C
+- Extended learning: Python & Machine Learning, applied to biomedical data statistics and analysis
+- Competition preparation: Mathematical modeling for biological and pharmaceutical data analysis scenarios
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Personal Tech Blog
+I record programming exercises, study notes and learning summaries here:
+https://Moon-zoom-hiker.github.io/blog
+
+## Repository Content
+1. C language homework and daily coding practices
+2. Python scripts for pharmaceutical data processing
+3. Mathematical modeling cases related to biomedicine
